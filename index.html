@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Principal</title>
+    <style>
+        body {
+            margin-top: 0px;
+            margin-left: 200px;
+            margin-right: 200px;
+        }
+
+
+        p,
+        h1 {
+            color: gray;
+        }
+
+        .contenedor {
+            position: relative;
+            display: inline-block;
+            text-align: center;
+            width: 100%;
+        }
+
+
+        .centrado {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .centrado>h1 {
+            color: #464542;
+            font-size: 50px;
+        }
+
+        .centrado>p {
+            color: white;
+            font-size: 30px;
+        }
+
+        .divPrincipal {
+            margin-left: 200px;
+            margin-right: 200px;
+        }
+
+        .divUno {
+            height: 100px;
+            padding: 10px;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .divTarjetas {
+            width: 33.%;
+            height: 350px;
+            margin-top: 50px;
+        }
+
+        .divTarjetas>p {
+            margin: 30px;
+
+        }
+
+        .divTarjetas>img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+        }
+
+        .divTres {
+            margin-top: 50px;
+            margin-left: 150px;
+            margin-right: 150px;
+        }
+
+        .bordeA {
+            border: solid 2px;
+            border-color: white;
+            width: 100%;
+            padding: 10px;
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <div class="contenedor">
+        <img src="recursos/img1.jpeg" alt="Imagen Uno" width="100%" height="100%">
+        <div class="centrado">
+            <h1>Simple HTML Template free Download</h1>
+            <p>Explore the world in any direction</p>
+            <a href="#" class="bordeA">Download Free intellisense for css</a>
+        </div>
+    </div>
+
+    <div class="divPrincipal">
+        <div class="divUno">
+            <h1>Our Journal</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sit tempore magni, aliquam, accusamus debitis
+                in
+                quae consequuntur nesciunt iusto soluta provident et reiciendis vel quibusdam doloribus odio iure!
+                Suscipit,
+                repellat. Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita rem incidunt adipisci, ipsa
+                repellat facere vel sed, molestias ipsum harum perspiciatis praesentium rerum at nostrum ipsam
+                consequatur nihil asperiores officia?</p>
+
+
+        </div>
+
+        <div class="flex">
+            <div class="divTarjetas">
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam, minima delectus, mollitia
+                    reiciendis quasi, hic excepturi ratione vel aspernatur soluta laborum libero fugiat. Hic magnam
+                    neque vitae accusamus tempore blanditiis?</p>
+
+                <img src="recursos/img2.jpg" alt="Imagen Dos">
+            </div>
+            <div class="divTarjetas">
+                <img src="recursos/img3.jpg" alt="Imagen Tres">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam nostrum dolore ea, cumque
+                    architecto sapiente rerum exercitationem culpa quia inventore excepturi ullam non placeat est
+                    obcaecati unde suscipit, magni nobis?</p>
+            </div>
+            <div class="divTarjetas">
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Adipisci rerum voluptatem sed commodi quae
+                    itaque numquam natus tempora fuga dolorem, totam rem perspiciatis, libero non minima deleniti
+                    reprehenderit animi repudiandae?</p>
+                <img src="recursos/img4.avif" alt="Imagen Cuatro">
+            </div>
+        </div>
+
+        <div class="divTres">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae molestiae dolores necessitatibus numquam
+                tenetur quia culpa distinctio iure a minima non commodi unde, id accusamus dolorum quam possimus earum
+                veniam? Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente quasi reiciendis harum!
+                Tenetur, hic quisquam aut officia iusto laborum excepturi eos aliquam distinctio ullam a ipsam,
+                repudiandae alias, vel odio. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repudiandae
+                incidunt corrupti fugiat soluta odio mollitia ipsam quia dolore ut provident tenetur facilis vitae hic
+                ipsum, perferendis doloremque, eum est ad.</p>
+        </div>
+
+    </div>
+</body>
+
+</html>
